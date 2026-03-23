@@ -1,0 +1,21 @@
+# Compiled binaries
+shared_memory/writer
+shared_memory/reader
+message_passing/pipe_demo
+message_passing/unix_socket_server
+message_passing/unix_socket_client
+message_passing/tcp_server
+message_passing/tcp_client
+benchmark/benchmark
+
+# Node.js
+server/node_modules/
+server/package-lock.json
+
+# macOS
+.DS_Store
+
+# Local article drafts (do not push)
+Article*.md
+IPC_DEEP_DIVE*.md
+IPC-API*.md
